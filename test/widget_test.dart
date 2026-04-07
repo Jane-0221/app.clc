@@ -17,7 +17,7 @@ void main() {
   ) async {
     await tester.pumpWidget(
       _testApp(
-        const HomeSummaryCard(
+        HomeSummaryCard(
           summary: MonthlySummary(
             month: DateTime(2026, 4),
             income: 680000,
@@ -69,6 +69,10 @@ void main() {
     await tester.tap(find.text('餐饮').last);
     await tester.pumpAndSettle();
 
+    await tester.ensureVisible(
+      find.byKey(const Key('submitTransactionButton')),
+    );
+    await tester.pumpAndSettle();
     await tester.tap(find.byKey(const Key('submitTransactionButton')));
     await tester.pumpAndSettle();
 

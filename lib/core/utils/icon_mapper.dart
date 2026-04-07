@@ -1,8 +1,27 @@
 import 'package:flutter/material.dart';
 
 IconData materialIcon(int codePoint) {
-  return IconData(codePoint, fontFamily: 'MaterialIcons');
+  return _materialIconMap[codePoint] ?? Icons.help_outline_rounded;
 }
+
+const Map<int, IconData> _materialIconMap = {
+  0xe850: Icons.account_balance_wallet_rounded,
+  0xe84f: Icons.account_balance_rounded,
+  0xe870: Icons.credit_card_rounded,
+  0xf8ff: Icons.wallet_rounded,
+  0xe8a1: Icons.payments_rounded,
+  0xf7d8: Icons.savings_rounded,
+  0xe56c: Icons.restaurant_rounded,
+  0xe571: Icons.local_taxi_rounded,
+  0xf1cc: Icons.shopping_bag_rounded,
+  0xe88a: Icons.home_rounded,
+  0xe40f: Icons.movie_rounded,
+  0xe548: Icons.local_hospital_rounded,
+  0xe80c: Icons.school_rounded,
+  0xe8f9: Icons.work_rounded,
+  0xe8b8: Icons.trending_up_rounded,
+  0xe227: Icons.attach_money_rounded,
+};
 
 final List<int> accountIconPresets = [
   Icons.account_balance_wallet_rounded.codePoint,

@@ -58,6 +58,7 @@ class SectionHeader extends StatelessWidget {
             ],
           ),
         ),
+        // ignore: use_null_aware_elements
         if (action case final action?) action,
       ],
     );
